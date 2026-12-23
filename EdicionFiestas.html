@@ -36,7 +36,7 @@
         .fi-titulo .t2{color:#687034;font-style:italic;font-size:clamp(2.8rem,8.6vw,5.6rem);letter-spacing:-.03em}
         .fi-intro{text-align:center;max-width:36rem;margin:0 auto 2.75rem;padding:0 1.25rem;font-size:1.05rem;line-height:1.5}
         .fi-looks{max-width:1040px;margin:0 auto 2rem;padding:0 1.25rem;display:grid;grid-template-columns:repeat(2,1fr);gap:2.5rem 1.5rem}
-        @media (max-width:700px){.fi-looks{grid-template-columns:1fr;gap:2.25rem}}
+        @media (max-width:700px){.fi-looks{grid-template-columns:1fr;gap:2.25rem;padding:0}}
         .fi-look{position:relative;margin:0}
         .fi-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none;background:#f2f1ee}
         .fi-track::-webkit-scrollbar{display:none}
@@ -131,8 +131,8 @@
             </figure>
             <figure class="fi-look">
                 <div class="fi-track" tabindex="0" aria-label="Look 2 de 4, 2 fotos">
-                    <img src="./images/fiestas/fiestas-02a.jpg?v=2" alt="Edición Fiestas, look 2, foto 1 de 2" loading="eager" width="1080" height="1350">
-                    <img src="./images/fiestas/fiestas-02b.jpg?v=2" alt="Edición Fiestas, look 2, foto 2 de 2" loading="lazy" width="1080" height="1350">
+                    <img src="./images/fiestas/fiestas-02b.jpg?v=2" alt="Edición Fiestas, look 2, foto 1 de 2" loading="eager" width="1080" height="1350">
+                    <img src="./images/fiestas/fiestas-02a.jpg?v=2" alt="Edición Fiestas, look 2, foto 2 de 2" loading="lazy" width="1080" height="1350">
                 </div>
                 <button type="button" class="fi-flecha fi-prev" aria-label="Foto anterior" hidden><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
                 <button type="button" class="fi-flecha fi-next" aria-label="Foto siguiente"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
